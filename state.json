@@ -1,0 +1,45 @@
+{
+  "guilds": {
+    "default": {
+      "youtubeLastVideoByChannel": {},
+      "twitchLiveByLogin": {},
+      "twitchLastStreamIdByLogin": {},
+      "twitchLastStartedAtByLogin": {}
+    },
+    "1463268252397342750": {
+      "youtubeLastVideoByChannel": {
+        "UCxkVqYpYAfj6tpqdIB1W-EQ": "bZ2zsVGk6H4"
+      },
+      "twitchLiveByLogin": {},
+      "twitchLastStreamIdByLogin": {},
+      "twitchLastStartedAtByLogin": {}
+    },
+    "1475167060186366036": {
+      "youtubeLastVideoByChannel": {
+        "UCxkVqYpYAfj6tpqdIB1W-EQ": "W_ezlG621BQ",
+        "UCmT2AwBfBiKwsj8ZHSNVHxA": "ijL_owTQV-g"
+      },
+      "twitchLiveByLogin": {},
+      "twitchLastStreamIdByLogin": {},
+      "twitchLastStartedAtByLogin": {}
+    },
+    "1479506490002903102": {
+      "youtubeLastVideoByChannel": {
+        "UCxkVqYpYAfj6tpqdIB1W-EQ": "W_ezlG621BQ",
+        "UCmT2AwBfBiKwsj8ZHSNVHxA": "9ovM1CU348Y"
+      },
+      "twitchLiveByLogin": {},
+      "twitchLastStreamIdByLogin": {},
+      "twitchLastStartedAtByLogin": {}
+    },
+    "1478124247267414066": {
+      "youtubeLastVideoByChannel": {
+        "UCmT2AwBfBiKwsj8ZHSNVHxA": "9ovM1CU348Y",
+        "UCxkVqYpYAfj6tpqdIB1W-EQ": "bZ2zsVGk6H4"
+      },
+      "twitchLiveByLogin": {},
+      "twitchLastStreamIdByLogin": {},
+      "twitchLastStartedAtByLogin": {}
+    }
+  }
+}

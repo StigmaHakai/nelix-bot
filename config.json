@@ -1,0 +1,304 @@
+{
+  "default": {
+    "guildId": "",
+    "prefix": "!",
+    "logChannelId": "",
+    "memberRoleId": "",
+    "rulesChannelId": "",
+    "rulesMessageId": "",
+    "rulesPresetId": "",
+    "welcome": {
+      "enabled": true,
+      "channelId": "",
+      "message": "Bienvenue {user} sur {server} ! Nous sommes maintenant {memberCount} membres."
+    },
+    "goodbye": {
+      "enabled": true,
+      "channelId": "",
+      "message": "{user} a quitté {server}."
+    },
+    "tickets": {
+      "enabled": true,
+      "categoryId": "",
+      "supportRoleIds": [],
+      "logChannelId": "",
+      "panelChannelId": "",
+      "panelMessageId": "",
+      "title": "Support",
+      "description": "Clique sur le bouton pour ouvrir un ticket."
+    },
+    "youtube": {
+      "enabled": true,
+      "channels": [
+        {
+          "channelId": "",
+          "announceChannelId": "",
+          "message": "Nouvelle vidéo : {title} {url} @everyone",
+          "channelName": ""
+        }
+      ],
+      "message": "Nouvelle vidéo : {title} {url}"
+    },
+    "twitch": {
+      "enabled": false,
+      "channels": [
+        {
+          "channelLogin": "",
+          "announceChannelId": "",
+          "message": "{name} est en live : {url} @everyone",
+          "displayName": ""
+        }
+      ],
+      "message": "{name} est en live : {url}"
+    },
+    "polling": {
+      "youtubeMinutes": 5,
+      "twitchMinutes": 2
+    }
+  },
+  "guilds": {
+    "1475167060186366036": {
+      "guildId": "",
+      "prefix": "!",
+      "logChannelId": "1475170934502461715",
+      "memberRoleId": "1475170845528690779",
+      "rulesChannelId": "1475170891766829097",
+      "rulesMessageId": "1479582680113872918",
+      "rulesPresetId": "default",
+      "welcome": {
+        "enabled": true,
+        "channelId": "1475170898519789679",
+        "message": "Bienvenue {user} sur {server} ! Nous sommes maintenant {memberCount} membres."
+      },
+      "goodbye": {
+        "enabled": true,
+        "channelId": "1475172069397496033",
+        "message": "{user} a quitté {server}."
+      },
+      "tickets": {
+        "enabled": true,
+        "categoryId": "",
+        "supportRoleIds": [
+          "1475170835936575600",
+          "1475170838029406474",
+          "1475170834078499119",
+          "1475174596675371212"
+        ],
+        "logChannelId": "",
+        "panelChannelId": "1478747379187454228",
+        "panelMessageId": "1479570804176851145",
+        "title": "Support",
+        "description": "Clique sur le bouton pour ouvrir un ticket."
+      },
+      "youtube": {
+        "enabled": true,
+        "channels": [
+          {
+            "channelId": "UCmT2AwBfBiKwsj8ZHSNVHxA",
+            "announceChannelId": "1475170902407647577",
+            "message": "Nouvelle vidéo : {title} {url}",
+            "channelName": "NelixMC"
+          },
+          {
+            "channelId": "UCxkVqYpYAfj6tpqdIB1W-EQ",
+            "announceChannelId": "1475170902407647577",
+            "message": "Nouvelle vidéo : {title} {url}",
+            "channelName": "Korailllee durno"
+          }
+        ],
+        "message": "Nouvelle vidéo : {title} {url}"
+      },
+      "twitch": {
+        "enabled": false,
+        "channels": [],
+        "message": "{name} est en live : {url}"
+      },
+      "polling": {
+        "youtubeMinutes": 5,
+        "twitchMinutes": 2
+      }
+    },
+    "1463268252397342750": {
+      "guildId": "",
+      "prefix": "!",
+      "logChannelId": "1475170934502461715",
+      "memberRoleId": "1475170845528690779",
+      "rulesChannelId": "1475170891766829097",
+      "rulesMessageId": "1478751826294866087",
+      "rulesPresetId": "",
+      "welcome": {
+        "enabled": true,
+        "channelId": "1475170898519789679",
+        "message": "Bienvenue {user} sur {server} ! Nous sommes maintenant {memberCount} membres."
+      },
+      "goodbye": {
+        "enabled": true,
+        "channelId": "1475172069397496033",
+        "message": "{user} a quitté {server}."
+      },
+      "tickets": {
+        "enabled": true,
+        "categoryId": "",
+        "supportRoleIds": [],
+        "logChannelId": "",
+        "panelChannelId": "",
+        "panelMessageId": "",
+        "title": "Support",
+        "description": "Clique sur le bouton pour ouvrir un ticket."
+      },
+      "youtube": {
+        "enabled": true,
+        "channels": [
+          {
+            "channelId": "UCxkVqYpYAfj6tpqdIB1W-EQ",
+            "announceChannelId": "1475170902407647577",
+            "message": "Nouvelle vidéo : {title} {url}",
+            "channelName": "Korailllee durno"
+          }
+        ],
+        "message": "Nouvelle vidéo : {title} {url}"
+      },
+      "twitch": {
+        "enabled": false,
+        "channels": [],
+        "message": "{name} est en live : {url}"
+      },
+      "polling": {
+        "youtubeMinutes": 5,
+        "twitchMinutes": 2
+      }
+    },
+    "1479506490002903102": {
+      "guildId": "",
+      "prefix": "!",
+      "logChannelId": "1479531166540370053",
+      "memberRoleId": "1475170845528690779",
+      "rulesChannelId": "1475170891766829097",
+      "rulesMessageId": "1478751826294866087",
+      "rulesPresetId": "",
+      "welcome": {
+        "enabled": true,
+        "channelId": "1479532489910259773",
+        "message": "🥳Bienvenue a toi {user} j'espère que tu te plaira ici 🥳\nNous sommes maintenant  {memberCount} 🎉"
+      },
+      "goodbye": {
+        "enabled": true,
+        "channelId": "1479532546038563027",
+        "message": ":sob: Au revoir {user} :sob:\nNous sommes maintenant {memberCount}"
+      },
+      "tickets": {
+        "enabled": true,
+        "categoryId": "1479531044851028193",
+        "supportRoleIds": [
+          "1479530875128647875",
+          "1479530877489778953",
+          "1479530878257598680",
+          "1479530891603607814",
+          "1479530894837678113"
+        ],
+        "logChannelId": "",
+        "panelChannelId": "1479531163864531004",
+        "panelMessageId": "1480261195859624199",
+        "title": "Support",
+        "description": "Clique sur le bouton pour ouvrir un ticket."
+      },
+      "youtube": {
+        "enabled": true,
+        "channels": [
+          {
+            "channelId": "UCmT2AwBfBiKwsj8ZHSNVHxA",
+            "announceChannelId": "1479531094499135598",
+            "message": "Nouvelle vidéo : {title} {url} @everyone",
+            "channelName": "NelixMC"
+          }
+        ],
+        "message": "Nouvelle vidéo : {title} {url}"
+      },
+      "twitch": {
+        "enabled": true,
+        "channels": [
+          {
+            "channelLogin": "https://www.twitch.tv/blazex_mc",
+            "announceChannelId": "",
+            "message": "{name} est en live : {url} @everyone",
+            "displayName": "https://www.twitch.tv/blazex_mc"
+          }
+        ],
+        "message": "{name} est en live : {url}"
+      },
+      "polling": {
+        "youtubeMinutes": 5,
+        "twitchMinutes": 2
+      }
+    },
+    "1478124247267414066": {
+      "guildId": "",
+      "prefix": "!",
+      "logChannelId": "1480276668945006592",
+      "memberRoleId": "1475170845528690779",
+      "rulesChannelId": "1475170891766829097",
+      "rulesMessageId": "1478751826294866087",
+      "rulesPresetId": "",
+      "welcome": {
+        "enabled": false,
+        "channelId": "1475170898519789679",
+        "message": "Bienvenue {user} sur {server} ! Nous sommes maintenant {memberCount} membres."
+      },
+      "goodbye": {
+        "enabled": false,
+        "channelId": "1475172069397496033",
+        "message": "{user} a quitté {server}."
+      },
+      "tickets": {
+        "enabled": false,
+        "categoryId": "",
+        "supportRoleIds": [],
+        "logChannelId": "",
+        "panelChannelId": "",
+        "panelMessageId": "",
+        "title": "Support",
+        "description": "Clique sur le bouton pour ouvrir un ticket."
+      },
+      "youtube": {
+        "enabled": true,
+        "channels": [
+          {
+            "channelId": "UCxkVqYpYAfj6tpqdIB1W-EQ",
+            "announceChannelId": "1478746797823492097",
+            "message": "Nouvelle vidéo : {title} {url}  @everyone",
+            "channelName": "Korailllee durno"
+          },
+          {
+            "channelId": "UCmT2AwBfBiKwsj8ZHSNVHxA",
+            "announceChannelId": "",
+            "message": "Nouvelle vidéo : {title} {url} @everyone",
+            "channelName": "NelixMC"
+          }
+        ],
+        "message": "Nouvelle vidéo : {title} {url}"
+      },
+      "twitch": {
+        "enabled": true,
+        "channels": [
+          {
+            "channelLogin": "https://www.twitch.tv/koraillee10",
+            "announceChannelId": "1478746996201361489",
+            "message": "{name} est en live : {url}",
+            "displayName": "https://www.twitch.tv/koraillee10"
+          },
+          {
+            "channelLogin": "https://www.twitch.tv/blazex_mc",
+            "announceChannelId": "1478747102728294493",
+            "message": "{name} est en live : {url} @everyone",
+            "displayName": "https://www.twitch.tv/blazex_mc"
+          }
+        ],
+        "message": "{name} est en live : {url}"
+      },
+      "polling": {
+        "youtubeMinutes": 5,
+        "twitchMinutes": 2
+      }
+    }
+  }
+}

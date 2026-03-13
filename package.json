@@ -1,0 +1,21 @@
+{
+  "name": "bot-nelix",
+  "version": "1.0.0",
+  "description": "Discord bot with moderation, rules, tickets, welcome/leave, and YouTube/Twitch announcements.",
+  "main": "electron-main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "bot": "node index.js",
+    "gui": "electron ."
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.5.0",
+    "fast-xml-parser": "^4.4.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "electron": "^28.1.0"
+  }
+}

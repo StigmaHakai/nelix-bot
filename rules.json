@@ -1,0 +1,28 @@
+{
+  "defaultId": "default",
+  "presets": [
+    {
+      "id": "default",
+      "title": "Règlement Test",
+      "description": "test",
+      "lines": [
+        "Respect avant tout",
+        "Aucun propos insultant, discriminatoire, haineux ou harcèlement ne sera toléré.",
+        "Pas de spam",
+        "Évite le flood, la pub non autorisée et les messages inutiles.",
+        "Contenu approprié",
+        "Pas de contenu NSFW, choquant ou illégal sur le serveur.",
+        "Respect du staff",
+        "Les décisions du staff doivent être respectées. En cas de problème, reste calme et contacte un modérateur.",
+        "Utilisation des salons",
+        "Chaque salon a un but précis, merci de l’utiliser correctement.",
+        "Pseudos et profils corrects",
+        "Les pseudos, photos et statuts doivent rester appropriés.",
+        "Sanctions",
+        "Tout non-respect du règlement peut entraîner un avertissement, un mute, un kick ou un ban.",
+        "🔴 En rejoignant *NelixMC & Korailler, tu acceptes ce règlement."
+      ],
+      "footer": "Clique sur le bouton pour obtenir le rôle membre."
+    }
+  ]
+}
